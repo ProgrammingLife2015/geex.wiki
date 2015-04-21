@@ -1,7 +1,7 @@
 # Roles
 
 * Product owner: Vennik
-* Scrum master: Hommes
+* Scrum master: Nieuwdorp
 
 # Week Plan
 
