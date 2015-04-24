@@ -2,7 +2,7 @@ List of tools used
 
 * GitHub (Versioning)
 
-* Telegram (messaging)
+* Telegram (Messaging)
 
 * Google drive (Sharing documents)
 
