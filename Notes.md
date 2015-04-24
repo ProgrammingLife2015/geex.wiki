@@ -1,4 +1,4 @@
-* 23-4-2015 [Hommes]
+### 23-4-2015 [Hommes]
 Ideeen voor visualisatie:
 Nieuwdorp heeft de graaf voor zich. Het idee is om per pad en per genoom in te kunnen zoomen en ze individueel uit te kunnen lichten.
 
