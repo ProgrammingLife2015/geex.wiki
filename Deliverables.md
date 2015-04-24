@@ -1,4 +1,0 @@
-# Deliverables
-## Sprintplans
-## Sprintreflections
-## Reports
