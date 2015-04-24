@@ -1,13 +1,13 @@
-# Roles
+## Roles
 * Scrum master: Nieuwdorp
 * Product owner: Vennik
 
 
-# Week Plan
+## Week plan
 
 Fridays: Sprint plan and Sprint retrospective
 
-# Daily Meetings
+## Daily meetings
 
 * Time: 9:30
 * Place: Via Telegram, DW
