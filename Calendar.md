@@ -1,4 +1,4 @@
 ## Deadlines
-* _24/04/2015 23.55_ **Sprintplan 1** 
+* `24/04/2015 23.55` **Sprintplan 1** 
 
 ## Meetings
