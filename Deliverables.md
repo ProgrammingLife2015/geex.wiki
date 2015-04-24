@@ -1,2 +1,0 @@
-# Sprintplans
-# Sprintreflections
