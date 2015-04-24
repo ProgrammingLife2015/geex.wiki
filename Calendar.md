@@ -1,4 +1,6 @@
 ## Deadlines
 * `24/04/2015 23.55` **Sprintplan 1** 
+* `26/04/2015 23.59` **[Information skills exam (Blackboard)](https://blackboard.tudelft.nl/webapps/portal/frameset.jsp?tab_tab_group_id=_10_1&url=%2Fwebapps%2Fblackboard%2Fexecute%2Flauncher%3Ftype%3DCourse%26id%3D_48836_1%26url%3D) ** 
 
 ## Meetings
+`24/04/2015 11.30 - 14.00` **EWI lobby** Started on project & sprintplan 1  
