@@ -1,1 +1,1 @@
-* [Sprintplan 1](https://github.com/vennik/contextproject/SE deliverables/Sprintplan1.pdf)
+* [Sprintplan 1](* [Sprintplan 1](../blob/master/SE deliverables/Sprintplan1.pdf))
