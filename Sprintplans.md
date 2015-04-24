@@ -1,1 +1,1 @@
-* [Sprintplan 1](Sprintplan1.pdf)
+* [Sprintplan 1](../../SE Deliverables/Sprintplan1.pdf)
