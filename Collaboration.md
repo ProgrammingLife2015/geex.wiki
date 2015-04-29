@@ -21,9 +21,20 @@ At the end of a sprint planning there will always be a sprintplan available whic
 This contract has been agreed to by:   Jasper Nieuwdorp, Jim Hommes, René Vennik
 *** Will the last one remove this line and set the issue on closed?
 
-
-
-
-
-
-// TODO Add workflow rules
+# workflow rules
+1. Take a task from the [issue section](https://github.com/Vennik/contextproject/issues/) on the repository assigned to you. 
+2. If the tasks is a code task: Start a new branch and name it: `<LABEL>/short-description`. Examples of valid branch names are: `task/sprintplan-2`,`enhancement/control-menu` and `feature/thee-graph`
+3. While working update the the [issue section](https://github.com/Vennik/contextproject/issues/) of the task you're working on regularly. 
+4. We use test driven development. First write tests and then implement the feature. 
+5. Commit regularly
+6. Done implementing means: 
+  * Test coverage > 75%
+  * Implements desired feature
+  * Maven builds without errors
+  * No severe issues reported by: FindBugs, CheckStyle, PMD, CPD and Travis  
+  * Code is commented
+7. When you believe to be done with a task, commit and create a pull request. 
+8. After 2 other persons reviewed your code and agreed to it, the last person of the 2 merges the branch.
+9. The owner of the tasks is responsible for deleting the branch from Github.
+10. Before the end of each iteration there should be UML supporting the code
+ 
