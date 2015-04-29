@@ -21,7 +21,7 @@ At the end of a sprint planning there will always be a sprintplan available whic
 This contract has been agreed to by:   Jasper Nieuwdorp, Jim Hommes, René Vennik
 *** Will the last one remove this line and set the issue on closed?
 
-# workflow rules
+# Workflow rules
 1. Take a task from the [issue section](https://github.com/Vennik/contextproject/issues/) on the repository assigned to you. 
 2. If the tasks is a code task: Start a new branch and name it: `<LABEL>/short-description`. Examples of valid branch names are: `task/sprintplan-2`,`enhancement/control-menu` and `feature/thee-graph`
 3. While working update the the [issue section](https://github.com/Vennik/contextproject/issues/) of the task you're working on regularly. 
