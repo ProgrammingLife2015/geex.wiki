@@ -4,4 +4,5 @@
 
 ## Meetings
 `24/04/2015 11.30 - 14.00` **EWI lobby** Started on project & sprintplan 1  
-`28/04/2015 9.30 - 9.45` **DW** Daily Scrum Meeting 1 (iteration 2) [hommes absent]
+`28/04/2015 9.30 - 9.45` **DW** Daily Scrum Meeting 1 (iteration 2) [hommes absent]  
+`29/04/2015 10.45 / 11.00` **EWI Cafeteria** Daily Scrum meeting 2 (iteration 2) 
