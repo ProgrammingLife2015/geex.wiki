@@ -18,7 +18,7 @@ Dividing the tasks is a process all team members will take place in. During the 
 At the end of a sprint planning there will always be a sprintplan available which will be used as a guideline for the upcoming iteration. 
 
 ***
-This contract has been agreed to by:   Jasper Nieuwdorp
+This contract has been agreed to by:   Jasper Nieuwdorp, Jim Hommes
 ***
 
 
