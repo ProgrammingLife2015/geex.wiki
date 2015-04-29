@@ -19,8 +19,7 @@ At the end of a sprint planning there will always be a sprintplan available whic
 
 ***
 This contract has been agreed to by:   Jasper Nieuwdorp, Jim Hommes, René Vennik
-Will the last one remove this line and set the issue on closed?
-***
+*** Will the last one remove this line and set the issue on closed?
 
 
 
