@@ -1,10 +1,85 @@
+### 01-5-2015 TA meeting [Nieuwdorp]
+User test: 
+- CYS file geladen voor nodes. 
+- Directory vasthouden zou fijn zijn. 
+- Hoe beweeg ik?
+- Scrollbalkje is veel te klein
+- Waar zijn de edges?
+- Wat zien we eigenlijk? 
+- Hoe werkt de schaal van de reference. liniaal in TKK refspace 
+- Wat zijn de getallen? 
+- Hoe zien we een variatie? iedere node een variatie toch? 
+
+Parsen gaat waarschijnlijk fout. iedere node een in en out edge?
+zou een keten van nodes moeten zijn vanaf de eerste node. 
+layouts op verschillende niveau's inladen. 
+
+Afstappen van layout gebaseerd op TKKref, echt op relatieve verhouding.  
+
+Parsefout: TKKref ipv TKK. Referentie genome links laten liggen. 
+coordinaten vanaf 1, IDs vanaf 0 
+
+Vragen: 
+ATCG percentages weergeven?
+Percentage van ATCG wellicht interesant. Op een heel hoog niveau. AT en CG en complement. 
+
+Mini map nuttig?
+Phylogenetic mini-map nuttig. 
+
+In de graph view, nodes die geen common ancestor hebben. andere node die paralele convergent evolution. Zodra nodes gaan collapsen Nodes die interessant zijn. Schijnbare common ancestor.
+
+Hoe ziet de end user eruit?
+Kan varieren. Highly educated clinicians computational biologist. Masters studenten, academisch studenten.  Brede
+
+Wat zijn de specs?
+4Gb geen overbodige luxe. 32 bits in 3e wereld landen. 
+Idealieter ook menselijk genome. Let wel op moorse law. 
+
+Is a questionaire possible?
+Questionare 10-15 minutes. 
+Of testen met logs.  1 malig 
+Discoverable. 
+Vaak gebruikte functies. 
+
+Tips:
+inlezen in Gen annotatie, tracks downloaden. 
+Donderdag avond draft van  sprintplan.
+Sprintplan efford on a scale. 
+
+### 30-4-2015 [Nieuwdorp]
+Boot
+Gisteren: Started work on exponential notation support for the tree
+Vandaag: Finish and check functionality of the tree
+Blokkades: there was an error in the dependency
+
+Oolbekkkink
+Gisteren: 
+Vandaag: 
+Blokkades: 
+
+Vennik
+Gisteren: Updated the product backlog and updated the wiki
+Vandaag: /
+Blokkades: Work commitments 
+
+Nieuwdorp
+Gisteren: Workflow/document flow gemaakt, checked rubics for missing points. 
+Vandaag: Architecture Design & Product vision
+Blokkades: Not clear what the requirements are for those deadline. 
+
+Hommes
+Gisteren: Catched up on the code & set up octopull
+Vandaag: Looked at the open issues 
+Blokkades:  Other commitments. 
+
+
 ### 29-4-2015 [Nieuwdorp]
 Boot
 Gisteren: Newick format file reader, werkt alleen niet met e-machten 
 Vandaag: e-machten support erin en omzetten naar JGrapht zodat hij weergegeven kan worden met de huidige graph controller. (Later een aparte controller)
 Blokkades:  / 
 
-Oollbekkink
+Oolbekkink
 Gisteren: PMD ticket gesloten
 Vandaag: Open tickets & UML.  
 Blokkades: /
