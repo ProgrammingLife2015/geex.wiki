@@ -18,8 +18,8 @@ Dividing the tasks is a process all team members will take place in. During the 
 At the end of a sprint planning there will always be a sprintplan available which will be used as a guideline for the upcoming iteration. 
 
 ***
-This contract has been agreed to by:   Jasper Nieuwdorp, Jim Hommes, René Vennik, Gerben Oolbekkink
-*** Will the last one remove this line and set the issue on closed?
+This contract has been agreed to by:   Jasper Nieuwdorp, Jim Hommes, René Vennik, Gerben Oolbekkin, Jasper Boot
+***
 
 # Workflow rules
 1. Take a task from the [issue section](https://github.com/Vennik/contextproject/issues/) on the repository assigned to you. 
