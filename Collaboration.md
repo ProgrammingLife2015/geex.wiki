@@ -35,6 +35,6 @@ This contract has been agreed to by:   Jasper Nieuwdorp, Jim Hommes, René Venni
   * Code is commented
 7. When you believe to be done with a task, commit and create a pull request. 
 8. After 2 other persons reviewed your code and agreed to it, the last person of the 2 merges the branch.
-9. The owner of the tasks is responsible for deleting the branch from Github.
+9. The owner of the tasks is responsible for deleting the branch from Github & Closing the issue.
 10. Before the end of each iteration there should be UML supporting the code
  
