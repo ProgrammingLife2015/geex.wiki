@@ -1,3 +1,27 @@
+### 01-5-2015 Scrum meeting [Nieuwdorp]
+Gerben afwezig 
+
+Boot 
+Gisteren: Inladen van de newick graphs is gelukt met e notatie, dep herschreven en nieuwe jar gemaakt. Nog niet upstream want geen visualisatie. 
+Vandaag: Verder werken & afmaken. en aparte controler[Tip: grid pane vervangen] 
+blokkades: /
+
+Vennik
+Gisteren: Graph parser fixed. All nodes are shown recursive
+Vandaag: Tekenen van de edges
+blokkades: /
+
+Hommes
+Gisteren: / 
+Vandaag: Papers zoeken. 
+blokkades:/ 
+
+Nieuwdorp
+Gisteren: Architecture design & product vision draft gemaakt
+Vandaag: Deliverables. 
+blokkades: /. 
+
+Vandaag: Planning, review & retrospect. 
 ### 01-5-2015 TA meeting [Nieuwdorp]
 User test: 
 - CYS file geladen voor nodes. 
