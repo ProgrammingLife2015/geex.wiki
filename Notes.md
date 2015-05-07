@@ -1,3 +1,57 @@
+### 07-5-2015 Scrum meeting [Nieuwdorp]
+Hommes
+Gisteren: Dropdown menu, implementatie uitgesteld, scrollbar octopull
+Vandaag: scrollbar fixen
+blokkade: kan niet via CSS
+
+Gerben: 
+Gisteren: UML, tool gevonden
+Vandaag: Diagram afmaken, Workspace 
+blokkade: /
+
+Boot: 
+Gisteren: werk-situatie 
+Vandaag: aan productvision
+Blokkade: Product vision hulp. Hommes helpt. 
+
+Nieuwdorp
+gisteren: Base counter afgemaakt
+vandaag: BaseCounter verbeteren, werken aan productplanning & sprintplan (inleveren)
+blokkade: /
+
+Vennik
+Gisteren: Base counter gerefactored & gereviewd 
+Vandaag: Meewerken (supervisen) 
+Blokkade: /
+
+### 06-5-2015 Scrum meeting [Nieuwdorp]
+René
+gisteren: graaf getekend in zijn volledigheid, nodes & edges. poging Graaf netjes tekenen. 
+vandaag: pull request van controller branch. werk verplichtingen. 
+blokkade: loader laat zich niet herladen. Boot ook geprobeerd. 
+
+Boot 
+gisteren: ook de controllers gesplit, tree factory en node factory 
+vandaag: factories bijschaven. 
+blokkade: / 
+
+Gerben
+gisteren: / 
+vandaag: UML en workspace. 
+blokkade: /
+
+
+Hommes
+gisteren: papers bekeken. 5+1, v
+vandaag: bibtex, dropdown afmaken, scrollbar beginnen
+blokkade: / 
+
+Nieuwdorp
+gisteren: DNA 
+vandaag: aansluiten op code & efficienter maken
+blokkade: javafx kennen
+
+
 ### 01-5-2015 Scrum meeting [Nieuwdorp]
 Gerben afwezig 
 
