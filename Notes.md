@@ -1,3 +1,29 @@
+### 11-5-2015 Scrum meeting [Nieuwdorp]
+Oolbekkink
+gisteren: UML Diagrams maken 
+vandaag: workspace feature
+blokkades: /
+
+Boot
+gisteren: begonnen product vision, gewerkt aan tree.  
+vandaag: Product vision, all issues that are open
+blokkades: geen feedback, 
+
+Vennik
+gisteren: Sequence is klikbaar, state patern met stack geimplementeerd, 
+vandaag: Product vision helpen
+blokkades: Pull requests blijven te lang open
+
+Hommes 
+gisteren: naar scrollbar gekeken, menubar implementeren 
+vandaag: Scrollbar, menu mergen
+blokkades: tot 20u de tijd
+
+Nieuwdorp
+gisteren: Productplanning.pdf 
+vandaag: product vision, sprint reflection
+blokkades: / 
+
 ### 07-5-2015 Scrum meeting [Nieuwdorp]
 Hommes
 Gisteren: Dropdown menu, implementatie uitgesteld, scrollbar octopull
