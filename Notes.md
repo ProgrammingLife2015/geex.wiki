@@ -1,3 +1,19 @@
+### 12-5-2015 TA meeting [Nieuwdorp]
+Interactie tussen boom en graph 
+Zoomen
+Highlighten   
+kleuring
+Diff -> heatmap
+
+hoogste niveau gen anotatie
+Waar zit een gen, en welk pad 
+
+active/passive genome 
+
+indexering nodes, blast voor mutaties (translocatie)
+
+preprocessing op graven op verschillende niveaus
+
 ### 11-5-2015 Scrum meeting [Nieuwdorp]
 Oolbekkink
 gisteren: UML Diagrams maken 
