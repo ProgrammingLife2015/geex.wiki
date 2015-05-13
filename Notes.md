@@ -1,3 +1,31 @@
+### 13-5-2015 Scrum meeting [Nieuwdorp]
+Gerben
+gisteren: Octopull en checkstyle gedaan. (16 errors)
+vandaag: /
+blokkades: Afwezigheid 
+
+Boot
+gisteren: PMD & Findbugs errors geresolved, begonnen met checkstyle. Stijl van Phylogenetic tree. 
+vandaag: Stijl van pHylogenetic tree & link. evt. 
+blokkades: afwezig
+
+Hommes
+Gisteren: / 
+Vandaag: Product planning 
+Blokkades: /
+
+Vennink
+gisteren: on-the-fly loaden complexer dan verwacht, 
+vandaag: Product planning & refactoren. Evt. scroll pane stylen
+blokkades: /
+
+Nieuwdorp
+Gisteren: begonnen ATCG percentage on node,   
+Vandaag: ATCG percentage on node. Product planning
+Blokkades: java FX complex. 
+
+vanaf donderdag ochtend in principe alleen vennink en nieuwdorp beschikbaar tot zondag avond. 
+
 ### 12-5-2015 TA meeting [Nieuwdorp]
 Interactie tussen boom en graph 
 Zoomen
