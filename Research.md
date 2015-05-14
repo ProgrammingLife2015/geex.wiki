@@ -1,3 +1,6 @@
+## Bibliography
+* [ShareLaTeX Bibliography](https://www.sharelatex.com/project/5554ef396ca0015f5dd8b5d6)
+
 ## Possible similarities between video editing software and genome sequence graph.
 
 * Genome sequence will stay the same
