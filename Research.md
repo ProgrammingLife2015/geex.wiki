@@ -1,5 +1,5 @@
 ## Bibliography
-* [ShareLaTeX Bibliography](https://www.sharelatex.com/project/5554ef396ca0015f5dd8b5d6)
+* [Google Drive Bibliography](https://drive.google.com/open?id=1YCjrFarolumOM8Ta0xq9zUib05SQxUlzAX2rgLyYUS0&authuser=0)
 
 ## Possible similarities between video editing software and genome sequence graph.
 
