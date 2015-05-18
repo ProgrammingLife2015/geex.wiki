@@ -1,3 +1,28 @@
+### 18-5-2015 Scrum meeting [Nieuwdorp]
+Vennik
+Gisteren: Breadcrumb, viewstack (servable), Layout verbeterd, ATCG legenda, Overlay verbeterd, On-the-fly loaden, spring reflection, plan, product planning verbeterd. Issues op github gezet. Verbeteringen 
+Vandaag: /
+Blokkades: / 
+
+Hommes
+Gisteren: Product planning aangepast. Mutations bekeken.  
+Vandaag: / 
+Blokkades:  up to date komen met programma
+
+Boot
+Gisteren: Phylogenetic tree verbeterd, clickable gemaakt.  
+Vandaag: Selectie op phylogenetic tree maken.
+Blokkades: / 
+
+Oolbekkink
+Gisteren: /   
+Vandaag: Splash screen & help functie
+Blokkades: Tijd
+
+Nieuwdorp
+Gisteren: Sprint plan, sprint reflection, product planning. ATCG percentages. Refactorying
+Vandaag: Inlezen annotaties. 
+Blokkades: /
 ### 13-5-2015 Scrum meeting [Nieuwdorp]
 Gerben
 gisteren: Octopull en checkstyle gedaan. (16 errors)
