@@ -1,4 +1,4 @@
-19-5-2015 Scrum [Nieuwdorp]
+###19-5-2015 Scrum [Nieuwdorp]
 Oolbekkink
 Gisteren: welcome screen begonnen. 
 Vandaag: Welcome screen afmaken (zonder recent items) & help overlay
