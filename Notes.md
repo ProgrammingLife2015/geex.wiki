@@ -1,3 +1,59 @@
+19-5-2015 Scrum [Nieuwdorp]
+Oolbekkink
+Gisteren: welcome screen begonnen. 
+Vandaag: Welcome screen afmaken (zonder recent items) & help overlay
+Blokkades: / 
+
+Vennik 
+Gisteren: for & if uit graphcontroller. & more refactoring. 
+Vandaag: Switch between phylo & graph. 
+Blokkades: /
+
+Boot
+Gisteren: Tree refactoren.  
+Vandaag: Cherry picken op phylo tree. 
+Blokkades: /
+
+Nieuwdorp
+Gisteren: Gen annotation bekeken.
+Vandaag: Gen annotation, wat onduidelijk is vragen. 
+Blokkades: niet duidelijk waar ik vragen moet stellen over gen annotatie. 
+
+Hommes
+Gisteren: Begonnen met error message
+Vandaag: Verder met error message
+Blokkades: /
+
+### 19-5-2015 TA meeting [Nieuwdorp]
+
+* Percentage ook in de legenda. 
+* Nodes collapsen.
+ 
+* Selectie op de nodes, en dan weergegeven op de Phylo tree (en vice versa) 
+
+* Zoeken op strand
+
+* Phylo Tree collapsable maken (belangrijk, verschil tussen leaves & parents) 
+
+* locallised zooming. 
+
+* Semantic zooming > filtering. 
+
+* Overzicht op het genome graag. 
+
+* Zoomen: Point mutations. 
+
+* Zoomen Point mutations achter elkaar
+
+* Afstand in het genome is belangrijk, Clusteren
+
+* Gen annotatie meenemen met zoomen. 
+
+* Key map overview. 
+
+*Voor vragen over annotatie kunnen we terecht bij Thomas Abeel.
+
+* Feedback op ingeleverde werk komt z.s.m.
 ### 18-5-2015 Scrum meeting [Nieuwdorp]
 Vennik
 Gisteren: Breadcrumb, viewstack (servable), Layout verbeterd, ATCG legenda, Overlay verbeterd, On-the-fly loaden, spring reflection, plan, product planning verbeterd. Issues op github gezet. Verbeteringen 
