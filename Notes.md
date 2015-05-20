@@ -1,3 +1,30 @@
+###20-5-2015 Scrum [Nieuwdorp]
+Boot
+Gisteren: /
+Vandaag: Cherry picking van phylotree.
+Blokkades: /
+
+Vennik
+Gisteren: /
+Vandaag: Optimalisatie graph (flattening graphs)  100 Genome set possible
+Blokkades: /
+
+
+Oolbekkink
+Gisteren: Newick library dependency in the jar. 
+Vandaag: fix building a runnable jar. 
+Blokkades: / 
+ 
+Hommes
+Gisteren: error message footer. 
+Vandaag: refine error message footer. start work on mutations
+Blokkades: /
+
+
+Nieuwdorp
+Gisteren: Annotatie file.      
+Vandaag: Coordinaten stelsel bekijken 
+Blokkades: Vragen abeel.  
 ###19-5-2015 Scrum [Nieuwdorp]
 Oolbekkink
 Gisteren: welcome screen begonnen. 
