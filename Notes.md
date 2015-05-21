@@ -1,3 +1,29 @@
+###21-5-2015 Scrum [Nieuwdorp]
+Vennik
+gisteren: optimalisatie van inladen. 
+vandaag:  verder met optimaliseren. Switchen tussen tree & graph.  
+blokkade: jGrapht (checkt of hij al bestaat is een hele zware functie)
+
+Boot
+gisteren: Cherry picken. 
+vandaag: laad knop bij cherry picken.
+blokkade: \
+
+Oolbekkink
+gisteren: de jar in orde maken. Workspace gerefactored.  
+vandaag: Help overlay. (top pane vervangen door anchorpane) 
+blokkade: /
+
+Hommes
+gisteren: Error messages samen met rené. Mutaties bekijken.  
+vandaag: Verder met mutaties. 
+blokkade: /
+
+Nieuwdorp
+gisteren: Annotatie gewerkt 
+vandaag:  Coordinaten systemen. 
+blokkade: vragen niet beantwoord. 
+
 ###20-5-2015 Scrum [Nieuwdorp]
 Boot
 Gisteren: /
