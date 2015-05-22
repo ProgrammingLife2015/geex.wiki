@@ -1,3 +1,30 @@
+###22-5-2015 Scrum [Nieuwdorp]
+Vennik
+Gisteren: /
+Vandaag: Switchen tussen tree en graph. 
+blokkades: Nog geen duidelijkheid hoe
+
+Boot
+Gisteren: Cherry picking werkt.  (styling later)
+Vandaag: Testen uitbreiden. overige to do's
+blokkades:/
+
+Oolbekkink
+Gisteren: Overlay van keymapping, artifact naar maven central
+Vandaag: Overlay afmaken. maven verder configureren
+blokkades: /
+
+Hommes
+Gisteren: gekeken naar mutaties (rené gaat helpen)
+Vandaag: Mutaties
+blokkades: lastig beginnen
+
+Nieuwdorp:
+Gisteren: Annotations geparsed en gekoppeld
+Vandaag: sprint plan & reflection. Mailtje.
+blokkades: geen antwoord op vragen. 
+
+idee: lijst met alle huidige genomes
 ###21-5-2015 Scrum [Nieuwdorp]
 Vennik
 gisteren: optimalisatie van inladen. 
