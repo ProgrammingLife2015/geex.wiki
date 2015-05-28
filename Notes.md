@@ -1,3 +1,30 @@
+###Scrum meeting 28-05-2015 [Oolbekkink]
+
+Boot:
+Gister gedaan: hihihihi Ikea family. Gisteren ....  ... Gisterern ... .. ... Gewerkt aan het beschikbaar maken van het menu aan de controllers. Juiste manier te vinden om een actie te plegen op het menu.
+Vandaag doen: Verder met gisteren
+Blokkades: Deze ideale werkplek
+
+Vennik:
+Gister gedaan: Detecteren van puntmutaties. Is gelukt.
+Vandaag doen: Daarmee verder. Het weergeven daarvan. Morgen voor de meeting (grote) af.
+Blokkades: Jim en die website
+
+Nieuwdorp:
+Gisteren gedaan: Detecteren van mutaties die resistentie veroorzaken. 
+Vandaag doen: Tests uitbreiden daarvan. Coordinaten stelsel fixen.
+Blokkades: Tentamen linalg
+
+Hommes:
+Gisteren gedaan: Aan mutaties gewerkt. Geupdate met master.
+Vandaag doen: Lekker verder werken. Probleem oplossen, het is nu een beunoplossing.
+Blokkades: NullpointerException, ontzettend moe. 
+
+Oolbekkink:
+Gisteren gedaan: Laden van services gebeurt nu zo snel mogelijk
+Vandaag doen: Afwerken preloaden
+Blokkades: Hopen dat het internet niet te traag is.
+
 ###22-5-2015 Scrum [Nieuwdorp]
 Vennik
 Gisteren: /
