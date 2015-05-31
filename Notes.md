@@ -1,3 +1,31 @@
+###Scrum meeting 29-05-2015 [Hommes]
+Vennik:
+Gister Gedaan: /
+Gaat vandaag doen: Nodecollapsing, presentatievoorbereiding (doet iedereen)
+Blokkades: Werk
+
+Boot:
+Gister Gedaan: De viewcontrollers roepen een (de)activate aan bij de maincontroller
+Gaat vandaag doen: Afwerken + tests schrijven + PR. En het niet opnieuw laten laden van de graph als je niks anders in de tree doet.
+Blokkades: Hond uitlaten
+
+Oolbekkink:
+Gister Gedaan: /
+Gaat vandaag doen: Ideëen preloaden uitwerken
+Blokkades: /
+
+Hommes:
+Gister Gedaan: Octopull & mutations branch reverted
+Gaat vandaag doen: Andere issue afwerken
+Blokkades: Weekendje weg
+
+Nieuwdorp is afwezig.
+
+W.v.t.t.k.:
+Goede kwaliteit sourcecode inleveren
+Sprintplan iedereen zijn eigen dingen afhandelen
+Na de presentatie nieuwe features besluiten + nieuwe sprintplan
+
 ###Scrum meeting 28-05-2015 [Oolbekkink]
 
 Boot:
