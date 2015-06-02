@@ -1,3 +1,28 @@
+###1-06-2015 Scrum  [Hommes]
+SCRUM
+1-06-2015
+
+Vennik:
+Gedaan: Sprint plan + reflection, model gesplitst van view nodes + graaf, stack
+Gaat doen: Single point mutations weergeven
+Blokkades: /
+
+Oolbekkink:
+Gedaan: preload workspace afgerond, diagrams geupdate, travis werkend gemaakt
+Gaat doen: voorgaande workspaces opslaan
+Blokkades: ATB
+
+Boot:
+Gedaan: sprint plan + reflection, Nodes worden groter bij muis 
+Gaat doen: afronden, met René kijken naar locator
+Blokkades: Moest wachten op René met collapsen
+
+Hommes:
+Gedaan: Sprint + reflection, menu refactoring, aan mutaties 
+Gaat doen: Mutations afronden en andere issues aannemen
+Blokkades: ATB
+
+
 ###29-05-2015 Scrum [Hommes]
 Vennik:
 Gister Gedaan: /
