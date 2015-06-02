@@ -1,4 +1,4 @@
-###Scrum meeting 29-05-2015 [Hommes]
+###29-05-2015 Scrum [Hommes]
 Vennik:
 Gister Gedaan: /
 Gaat vandaag doen: Nodecollapsing, presentatievoorbereiding (doet iedereen)
@@ -7,7 +7,7 @@ Blokkades: Werk
 Boot:
 Gister Gedaan: De viewcontrollers roepen een (de)activate aan bij de maincontroller
 Gaat vandaag doen: Afwerken + tests schrijven + PR. En het niet opnieuw laten laden van de graph als je niks anders in de tree doet.
-Blokkades: Hond uitlaten
+Blokkades: /
 
 Oolbekkink:
 Gister Gedaan: /
@@ -26,10 +26,10 @@ Goede kwaliteit sourcecode inleveren
 Sprintplan iedereen zijn eigen dingen afhandelen
 Na de presentatie nieuwe features besluiten + nieuwe sprintplan
 
-###Scrum meeting 28-05-2015 [Oolbekkink]
+###28-05-2015 Scrum [Oolbekkink]
 
 Boot:
-Gister gedaan: hihihihi Ikea family. Gisteren ....  ... Gisterern ... .. ... Gewerkt aan het beschikbaar maken van het menu aan de controllers. Juiste manier te vinden om een actie te plegen op het menu.
+Gister gedaan: Gewerkt aan het beschikbaar maken van het menu aan de controllers. Juiste manier te vinden om een actie te plegen op het menu.
 Vandaag doen: Verder met gisteren
 Blokkades: Deze ideale werkplek
 
@@ -52,6 +52,30 @@ Oolbekkink:
 Gisteren gedaan: Laden van services gebeurt nu zo snel mogelijk
 Vandaag doen: Afwerken preloaden
 Blokkades: Hopen dat het internet niet te traag is.
+###26-05-2015 Scrum [Nieuwdorp]
+Oolbekkink
+Gisteren: Welcome screen, begonnen voorladen (alles generiek gemaakt)  
+Vandaag: Preloaden van de graph. 
+Blokkades: /
+
+Vennik
+Gisteren: Sprint-plan, reflection. Double dispatch, mergen. 
+Vandaag: /
+Blokkades: Vrijdag avond.   
+
+// Semantic zooming (nodes collapsen)
+
+Boot
+Gisteren: cherrypicken tree afgemaakt. 
+Vandaag: Refactoren & stylen. 
+Blokkades:/
+
+Nieuwdorp
+Gisteren: Sprint-plan, reflection. Mergen. 
+Vandaag: Immunizatie annotatie invoeren, mailtje abeel goed begrijpen. Tabel Browser reporten
+Blokkades: / 
+
+Hommes is afwezig
 
 ###22-5-2015 Scrum [Nieuwdorp]
 Vennik
