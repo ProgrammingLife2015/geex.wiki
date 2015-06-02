@@ -5,9 +5,9 @@
 * Travis (cont. integration)  
 * Maven (Building)  
 * Cobertura (Code coverage)  
-* JaCoCO (Code coverage Java 8 Features)  
+* PlantUML (UML diagrams)
 * Checkstyle (Style checking)  
 * Octopull (Code analysis in pullrequests)  
 * PMD (Source code analyzer)
-
+* InCode (Detecting design flaws)
 
