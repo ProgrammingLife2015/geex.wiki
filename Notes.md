@@ -1,3 +1,30 @@
+# Scrum meeting 03/06/15 [Oolbekkink]
+
+Nieuwdorp:
+Gister gedaan: ListView voor selecteren nodes
+Vandaag doen: Daarmee verder
+Blokkades: Niet echt
+
+Boot:
+Gister gedaan: huhuhjuhuju Bezig met de zoom. Er is een foutje ingeslopen met de merge.
+Vandaag doen: Daarmee verder. Positie bepalen in de graph. 
+Blokkades: Nee
+
+Vennik:
+Gister gedaan: Mogelijk gemaakt om subgraphs te bekijken. Switchen tussen collapsed en niet collaped. Active view is nu een property. Menu gerefactored. clean up single strain
+Vandaag doen: Variabele edge breedte. Boot
+Blokkades: -
+
+Hommes:
+Gister gedaan: SA doen. Mutaties dingen updaten
+Vandaag doen: Mutaties dingen updaten
+Blokkades: Trouwen
+
+Oolbekkink:
+Gister gedaan: Previous workspaces
+Vandaag doen: Dat netjes maken.
+Blokkades: Weinig tijd
+
 ###1-06-2015 Scrum  [Hommes]
 SCRUM
 1-06-2015
