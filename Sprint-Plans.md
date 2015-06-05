@@ -4,3 +4,4 @@
 * [Sprintplan 4](../blob/master/SE deliverables/Sprintplan4.pdf)
 * [Sprintplan 5](../blob/master/SE deliverables/Sprintplan5.pdf)
 * [Sprintplan 6](../blob/master/SE deliverables/Sprintplan6.pdf)
+* [Sprintplan 7](../blob/master/SE deliverables/Sprintplan7.pdf)
