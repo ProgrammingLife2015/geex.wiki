@@ -3,3 +3,4 @@
 * [Sprintreflection 3](../blob/master/SE deliverables/Sprintreflection3.pdf)
 * [Sprintreflection 4](../blob/master/SE deliverables/Sprintreflection4.pdf)
 * [Sprintreflection 5](../blob/master/SE deliverables/Sprintreflection5.pdf)
+* [Sprintreflection 6](../blob/master/SE deliverables/Sprintreflection6.pdf)
