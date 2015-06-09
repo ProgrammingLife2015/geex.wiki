@@ -1,4 +1,78 @@
-# Scrum meeting 03/06/15 [Oolbekkink]
+###09-06-15 Scrum [Nieuwdorp]
+Vennik
+gisteren: / 
+vandaag: Abstract graphcontroller & locator. SA mailen
+Blokkades: /
+
+Boot
+gisteren: graph controller test error resolven.
+vandaag: Verder met subtree.
+Blokkades: /
+
+Oolbekkink
+gisteren: opsplitsen van project in modules.   
+vandaag: Maven Site fixen. 
+Blokkades: /
+
+Nieuwdorp
+gisteren: Parsers generiek gemaakt.  Issues op github gezet.
+vandaag: Test uitbreiden en ander issue. 
+Blokkades: /
+
+Hommes is afwezig
+###08-06-15 Scrum [Nieuwdorp]
+Boot:
+gisteren Refactor Newick tree (subtree was nodig, not designed for extension). 
+vandaag Improve tests, Listener op rootnode werkt niet helemaal. 
+blokkades /
+
+Hommes:
+gisteren mutations (zo goed als af), zit nog een bug in. 
+vandaag mutations debuggen. 
+blokkades /
+
+Oolbekkink:
+gisteren: UML diagrams, geen cyclische dependancies, recent workspace & project opsplitsen in modules.  
+vandaag: modules releasen, maven site werken. 
+blokkades: /
+
+Vennik: 
+gisteren Locator (heeft refactor nodig), recent workspaces in menu. Rxjava bekeken.    
+vandaag graph load zoom. Veel semantic zooming. 
+blokkades
+
+Nieuwdorp:
+gisteren meegewerkt aan Sprintplan & reflection, gekeken naar marken van strands. 
+vandaag Marken van strands & concreet annotaion 
+blokkades annotations complex. 
+
+
+###04-06-15 Scrum [Nieuwdorp]
+Oolbekkink
+Gisteren: Recent workspace werkt.
+Vandaag: afmaken.
+Blokkades: /
+
+Vennik
+Gisteren: Gerefectored, sterams toegevoegd (1to10K rule), gewichten aan edges gehangen en getest. 
+Vandaag: optimalisaties. Point mutation niveau toevoegen. Selectie van strands.   
+Blokkades: / 
+
+Boot
+Gisteren: Zoom functie (testen is lastig).  
+Vandaag: Positie in de graph relatief to de strand. 
+Blokkades: /
+
+Nieuwdorp
+Gisteren: Side view afgemaakt.    
+Vandaag: Graph functie om strands rood te maken. 
+Blokkades: /
+
+Hommes
+Gisteren: Mutatie detectie algoritme.
+Vandaag:  afmaken van mutatie detectie. 
+Blokkades: /
+###03-06-15  Scrum [Oolbekkink]
 
 Nieuwdorp:
 Gister gedaan: ListView voor selecteren nodes
@@ -24,6 +98,27 @@ Oolbekkink:
 Gister gedaan: Previous workspaces
 Vandaag doen: Dat netjes maken.
 Blokkades: Weinig tijd
+
+###02-06-2015 scrum [nieuwdorp]
+Oolbekkink
+Gisteren: Persistant storage voor eerder geladen workspaces. gebruikt SQLjet (SQLite)
+Vandaag: Laden van de workspace verbeteren. 
+Blokkades: /
+
+Vennik
+Gisteren: Graph opsplitsen (bollen hebben informatie (begin/einde). 
+Vandaag: Bug bij inlezen van lijnbreedte. (als quickfix niet mogelijk is, anders visualiseren). Calculations als backgroundtasks.  
+Blokkades: /
+
+Boot
+Gisteren: Magnifying nodes (a la OSX) 
+Vandaag: Pull request fixen. en magnifying afmaken.
+Blokkades: /
+
+Nieuwdorp
+Gisteren: /
+Vandaag: Selecteerbaar maken van strands. 
+Blokkades: /
 
 ###1-06-2015 Scrum  [Hommes]
 SCRUM
