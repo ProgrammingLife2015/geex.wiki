@@ -1,3 +1,55 @@
+###11-06-15 Scrum [Nieuwdorp]
+Vennik:
+Gisteren Selectie van strands zichtbaar maken. 
+Vandaag indels filteren en collapsen. 
+Blokkades /
+
+Oolbekkink
+Gisteren maven site werkt. 
+Vandaag search functie beginnen. 
+Blokkades /
+
+Boot
+Gisteren subnewick afgemaakt (sources doorgeven gaat goed). 
+Vandaag meehelpen met annotations
+Blokkades /
+
+Hommes
+Gisteren mutations collapsen. 
+Vandaag verder met collapsen. 
+Blokkades /
+
+Nieuwdorp
+Gisteren Annotations koppelen aan project
+Vandaag verder met annotations
+Blokkades / 
+
+
+###10-06-15 Scrum [Nieuwdorp]
+Boot:
+Gisteren Selection op subtree, zit nog een bug in. 
+Vandaag selection op subtree debuggen & tests
+blokkades \
+
+Oolbekkink:
+Gisteren Maven Site gefixt
+Vandaag Maven site afmaken & quick search. 
+blokkades \
+
+Hommes:
+Gisteren Mutations detection, ResetView, Message controller. 
+Vandaag Tests verbeteren. 
+blokkades indeling taken lastig
+
+Vennik:
+Gisteren Zoom in apparte package, Memory optimalisatie (buckets), Graph locator.
+Vandaag Graph locator testen, Lijnen connecten. 
+blokkades \ 
+
+Nieuwdorp:
+Gisteren Parsers herschreven. 100% Test coverage
+Vandaag Annotiations 
+blokkades \ 
 ###09-06-15 Scrum [Nieuwdorp]
 Vennik
 gisteren: / 
