@@ -1,3 +1,26 @@
+###12-06-15 Scrum [Nieuwdorp]
+Gerben:
+gisteren UML diagrammen (per module), Error messaging rood.  
+vandaag Search functions. 
+blokkades /
+
+Boot:
+gisteren Annotations, Mac Debugging. 
+vandaag Display annotations in graph. 
+blokkades: vanavond weinit tijd. 
+Maandag afwezig bij scrum. 
+
+Vennik: 
+gisteren Phylogenetic overlay toggelen, indels weergeven, Collapsing, Graph annotations property based. Maven Package
+vandaag Esc om de help te escapen. 
+blokkades /
+
+Nieuwdorp:
+gisteren Annotations, Sprintplan, sprint en reflection. 
+vandaag Openstaande issues langslopen. 
+blokkades / 
+
+Hommes is afwezig
 ###11-06-15 Scrum [Nieuwdorp]
 Vennik:
 Gisteren Selectie van strands zichtbaar maken. 
