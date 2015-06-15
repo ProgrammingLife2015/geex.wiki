@@ -1,3 +1,26 @@
+###13-06-15 Scrum [Nieuwdorp]
+Oolbekkink:
+Gisteren Warning message + Logger, Parsers cancelbaar gemaakt, UML diagram (werkt weer in site) en search. 
+Vandaag Interestingness bepalen
+Blokkades \
+
+Vennik:
+Gisteren Base windows, en N nodes filter. 
+Vandaag Meer collapsen. 
+Blokkades \ 
+
+Hommes:
+Gisteren Esc to exit F1, Display tions. 
+Vandaag Headers in views & Shortcuts updaten.
+Blokkades \ 
+
+Nieuwdorp:
+Gisteren Sprintplan & Reflection, Issues op github gezet. 
+Vandaag Final report doorlopen. 
+Blokkades \
+
+Boot is afwezig. 
+
 ###12-06-15 Scrum [Nieuwdorp]
 Gerben:
 gisteren UML diagrammen (per module), Error messaging rood.  
