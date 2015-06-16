@@ -1,4 +1,29 @@
-###13-06-15 Scrum [Nieuwdorp]
+###16-06-15 Scrum [Nieuwdorp]
+Vennik:
+gisteren \
+vandaag \
+blokkades \
+
+Oolbekkink:
+gisteren hoogte van newick tree gefixt, travis geoptimaliseerd, Test uses infinte parser. 
+vandaag Filter bouwen, Base length
+blokkades \
+
+Boot:
+gisteren \
+vandaag Annotations in graph. 
+blokkades \
+
+Nieuwdorp
+gisteren final report bekeken
+vandaag Taak verdeling final report
+blokkades
+
+Eindsprint plannen
+
+Hommes is afwezig
+
+###15-06-15 Scrum [Nieuwdorp]
 Oolbekkink:
 Gisteren Warning message + Logger, Parsers cancelbaar gemaakt, UML diagram (werkt weer in site) en search. 
 Vandaag Interestingness bepalen
