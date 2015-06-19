@@ -1,3 +1,31 @@
+###17-06-15 Scrum [Nieuwdorp]
+Hommes:
+Gisteren Reset view, overlay updaten. 
+Vandaag Headers
+Blokkades \
+
+Boot:
+Gisteren \
+Vandaag Mutations in de graph zetten
+Blokkades \
+
+Vennik:
+Gisteren \
+Vandaag indel shift, dummy node, Bubble zoom, Doorgeven dat er annotations in zitten. 
+Blokkades \
+
+Oolbekkink:
+Gisteren Models gerefactored, SONAR server gedeployed. 
+Vandaag Baselength filter.
+Blokkades \
+
+Nieuwdorp:
+Gisteren Takenlijst final report opgesteld. 
+Vandaag Schrijven voor Final report, Ach design, Legenda bollen. 
+Blokkades \
+
+- Filter headers.
+
 ###16-06-15 Scrum [Nieuwdorp]
 Vennik:
 gisteren \
