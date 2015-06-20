@@ -15,5 +15,5 @@
 * Checkstyle (Style checking)  
 * Octopull (Code analysis in pullrequests)  
 * PMD (Source code analyzer)
-* FindBugs
+* FindBugs (Automatic bug detection)
 * InCode (Detecting design flaws)
