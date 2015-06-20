@@ -1,7 +1,7 @@
 ## Documents
 * [Productplanning](../blob/master/SE deliverables/Productplanning.pdf)
-* [Productvision](../blob/master/SE deliverables/Productvision.pdf)
-* [Emergent architecture design ](../blob/master/SE deliverables/Architecturedesign.pdf)
+* [Productvision](../blob/master/SE deliverables/ProductVision.pdf)
+* [Emergent architecture design ](../blob/master/SE deliverables/ArchitectureDesign.pdf)
 
 ## Sprintplans 
 * [Sprintplan 1](../blob/master/SE deliverables/Sprintplan1.pdf)
