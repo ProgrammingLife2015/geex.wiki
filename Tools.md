@@ -9,7 +9,7 @@
 * Google drive (Sharing documents)  
 * Travis (cont. integration)  
 * Maven (Building)  
-* Sonare Qube (Code quality report)
+* Sonar Qube (Code quality report)
 * Cobertura (Code coverage)  
 * PlantUML (UML diagrams)
 * Checkstyle (Style checking)  
