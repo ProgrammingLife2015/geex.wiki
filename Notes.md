@@ -1,3 +1,26 @@
+###21-06-15 Scrum [Nieuwdorp]
+Boot
+Gisteren Zoom functie getest. 
+Vandaag Verslagen meer tests. 
+Blokades /
+
+Oolbekkink
+Gisteren sorteren gefixt
+Vandaag sorteren afmaken, sonar issues. 
+Blokades /
+
+Vennik
+Gisteren Drug resistance causing mutations displayed in graph. Scalable gemaakt. Onder de nodes DRCM voor annotations aan de graph gekoppelt. 
+Vandaag persoonlijke verslag. 
+Blokades /
+
+Nieuwdorp
+Gisteren Personal essay 
+Vandaag Takenlijst opstellen, legenda maken. 
+Blokades /
+
+Hommes is afwezig
+
 ###17-06-15 Scrum [Nieuwdorp]
 Hommes:
 Gisteren Reset view, overlay updaten. 
