@@ -1,3 +1,29 @@
+###23-06-2015
+Boot
+Gisteren Personal Essay, Zoom tests.
+Vandaag testen, javadoc zoom. 
+Blokkades /
+
+Hommes
+Gisteren Personal Essay. 
+Vandaag /
+Blokkades /
+
+Vennik
+Gisteren bubble zoom, reset view aangepast. 
+Vandaag locatie vasthouden. 
+Blokkades /
+
+Oolbekkink
+Gisteren Personal essay, Sonar issues, feedback bastiaan, sorting. 
+Vandaag Creat filter on base length. 
+Blokkades /
+
+Nieuwdorp
+Gisteren Styling, issues van bastiaan. 
+Vandaag styling sorten, legenda updaten, final report fixen. 
+Blokkades /
+
 ###21-06-15 Scrum [Nieuwdorp]
 Boot
 Gisteren Zoom functie getest. 
