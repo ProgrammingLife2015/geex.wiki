@@ -1,3 +1,26 @@
+###24-06-2015
+Boot
+Gisteren SonarQube dingen
+Vandaag verder met sonarQube en tests, Usability test, 
+Blokkades /
+
+Gerben
+Gisteren Refactor in graph filters, EAD,  
+Vandaag EAD
+Blokkades /  
+
+Vennik
+Gisteren Refactor van core, minor fixes & support , Usability test
+Vandaag Annotations bekijken, SE & EAD
+Blokkades /
+
+Nieuwdorp
+Gisteren Styling, Legenda, Usability test
+Vandaag InCode issues, Missing promisses, EAD & Poster
+Blokkades /
+
+hommes is afwezig
+
 ###23-06-2015
 Boot
 Gisteren Personal Essay, Zoom tests.
