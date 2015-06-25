@@ -1,4 +1,5 @@
 ## Documents
+* [Final report](../blob/master/SE deliverables/Final_report_PL_group_2.pdf)
 * [Productplanning](../blob/master/SE deliverables/Productplanning.pdf)
 * [Productvision](../blob/master/SE deliverables/ProductVision.pdf)
 * [Emergent architecture design ](../blob/master/SE deliverables/ArchitectureDesign.pdf)
